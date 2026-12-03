@@ -1,6 +1,6 @@
 # data
 
-Dados gerados pelo laboratório: séries de simulação (CSV) e os gráficos feitos a partir delas. Ficam aqui, e não no repositório de especificação, para que `spec-tennessee-eastman` guarde só documentação e discussão de issues. Movidos de lá em 2026-10-08; os experimentos que os produziram estão descritos em [`spec-tennessee-eastman/experimentos.md`](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman/blob/main/experimentos.md).
+Dados gerados pelo laboratório: séries de simulação (CSV) e os gráficos feitos a partir delas. Ficam aqui, e não no repositório de especificação, para que `spec-tennessee-eastman` guarde só documentação e discussão de issues. Movidos de lá em 2026-10-08; os experimentos que os produziram estão descritos em [`spec-tennessee-eastman/experimentos.md`](https://github.com/Batchuka/spec-tennessee-eastman/blob/main/experimentos.md).
 
 | Pasta | Experimentos | Planta |
 |---|---|---|

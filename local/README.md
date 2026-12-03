@@ -155,5 +155,5 @@ kind delete cluster --name tep-lab          # destruir o cluster
 
 ## Issues relacionadas
 
-- [#77 — Funcao de custo J observavel pelo Kubernetes (epic)](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman/issues/77)
-- [#80 — Manifestos TEP e infra sem gRPC](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman/issues/80)
+- [#77 — Funcao de custo J observavel pelo Kubernetes (epic)](https://github.com/Batchuka/spec-tennessee-eastman/issues/77)
+- [#80 — Manifestos TEP e infra sem gRPC](https://github.com/Batchuka/spec-tennessee-eastman/issues/80)

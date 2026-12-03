@@ -2,7 +2,7 @@
 
 Everything needed to run the Tennessee Eastman supervision lab on one machine, and the record of what was run on it.
 
-The lab puts a simulated chemical plant (the Tennessee Eastman process) under the watch of a Kubernetes controller that judges it against a declared operating policy. What the project is and what came out of it are explained in [`spec-tennessee-eastman`](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman); this repository is how to reproduce it.
+The lab puts a simulated chemical plant (the Tennessee Eastman process) under the watch of a Kubernetes controller that judges it against a declared operating policy. What the project is and what came out of it are explained in [`spec-tennessee-eastman`](https://github.com/Batchuka/spec-tennessee-eastman); this repository is how to reproduce it.
 
 | Folder | What is in it |
 |---|---|
@@ -67,7 +67,7 @@ Then connect to `opc.tcp://tep-plant:4840/tep/server/` (no security, anonymous).
 | Changing the policy live | lower `maxCost` to 160 with `kubectl edit operatingpolicy tep-mode1` | the supervisor re-evaluates at once; `NonCompliant` on the third evaluation, about a minute later | — |
 | PI loops (Experiment 27) | `pi` images, speed 30, wait about 35 min | the reactor level drains, the cost falls, `NonCompliant` from the level limit around 31 h of process time, plant lost near 33 h | [`data/experiment_89/`](data/experiment_89/) |
 
-`setup.sh` re-applies the manifests, so it undoes any `kubectl edit`. Each experiment is described in full in [`experimentos.md`](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman/blob/main/experimentos.md).
+`setup.sh` re-applies the manifests, so it undoes any `kubectl edit`. Each experiment is described in full in [`experimentos.md`](https://github.com/Batchuka/spec-tennessee-eastman/blob/main/experimentos.md).
 
 To record a run, with the lab up (Python 3.9 or later, standard library only):
 
@@ -89,4 +89,4 @@ Everything the supervisor knows about the TEP is in [`local/k8s/tep/`](local/k8s
 | [`policy-mode1.yaml`](local/k8s/tep/policy-mode1.yaml) | Mode 1: product targets, operating limits, cost budget (170.6 $/h), persistence, and the three control loops with their quality and tracking criteria. |
 | [`plant.yaml`](local/k8s/tep/plant.yaml) | The plant: where its historian is, which policy is active, how often to evaluate. |
 
-Each one is explained line by line in the [design notes](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman/tree/main/docs/issue77_cost_function_k8s).
+Each one is explained line by line in the [design notes](https://github.com/Batchuka/spec-tennessee-eastman/tree/main/docs/issue77_cost_function_k8s).
